@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: inline;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+nav a {
+    font-size: 18px;
+    font-weight: 400px;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    font-weight: bold;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: white;
+    color: #00c8eb;
+}
+
+.jumbotron {
+    font-size: 20px;
+    padding: 60px;
+    background-color: #00c8eb;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    background-color: #00a2c6;
+    padding: 10px;
+    position: sticky;
+    top: 0px;
+}
+
+nav ul {
+  padding-inline: 4rem;
+  display: flex;
+  gap: 3rem;
+}
+
+nav li {
+    list-style-type: none;
+}
+
+main {
+    padding: 30px;
+    display: flex;
+    gap: 1.5rem;
+}
+
+h2, h3 {
+    color: #00a2c6;
+}
+
+.featured-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    object-position: 0% 50%;
+}
+
+.card {
+     box-shadow: 0px 4px 8px 0 rgba(10, 149, 224, 0.6);
+     border-radius: 10px;
+     padding: 20px;
+     margin: 25px;
+}
+
+#content {
+    flex: 5;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem 2rem;
+}
+
+.profile header {
+    text-align: center;
+    padding: 20px;
+}
+
+.profile img {
+    width: 120px;;
+}
+
+aside {
+    flex: 1;
+}
+
+footer {
+    padding: 20px;
+    color: white;
+    background-color: #00a2c6;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 1100px) {
+  main {
+    flex-flow: column nowrap;
+  }
+
+  main aside {
+    align-self: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  nav ul {
+     justify-content: center;
+    }
+
+  main aside {
+     align-self: stretch;
+    }
+}
